@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask in the Raubot LM repository
+    url: https://github.com/RaubotLM/Raubot-LM/issues/new/choose
+    about: Questions and problems about the engines and the program are all handled in the main program repository.
